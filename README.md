@@ -1,6 +1,8 @@
 # IRON VOLLEY
 
-A seven-a-side pixel soccer game, and the sister game to IRON HAVOC. Open `index.html` in a browser to play: there is nothing to install or build.
+A seven-a-side pixel soccer game, and the sister game to [IRON HAVOC](https://github.com/rishivexe-alt/IRON-HAVOC).
+
+**[Play it in your browser](https://rishivexe-alt.github.io/IRON-VOLLEY/)**, or open `index.html` from a copy of this folder: there is nothing to install or build.
 
 ## Playing
 
